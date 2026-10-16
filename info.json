@@ -1,0 +1,14 @@
+{
+  "name": "USDT",
+  "type": "ERC20",
+  "symbol": "USDT",
+  "decimals": 18,
+  "description": "Tethor USD (TUSD) is a fully collateralized stablecoin pegged 1:1 to the US Dollar. The most transparent and reliable digital dollar on the market.",
+  "website": "https://furlanfusion.github.io/tethorusd/",
+  "explorer": "https://etherscan.io/token/0xdAf804eEd06c56699337F902f675653c3c5Bdec7",
+  "status": "active",
+  "id": "0xdAf804eEd06c56699337F902f675653c3c5Bdec7",
+  "links": [],
+  "tags": []
+}
+
