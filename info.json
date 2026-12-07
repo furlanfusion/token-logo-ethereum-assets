@@ -1,9 +1,9 @@
 {
-  "name": "USDT",
+  "name": "Tethor USD",
   "type": "ERC20",
   "symbol": "USDT",
   "decimals": 18,
-  "description": "Tethor USD (TUSD) is a fully collateralized stablecoin pegged 1:1 to the US Dollar. The most transparent and reliable digital dollar on the market.",
+  "description": "Tethor USD (USDT) is an independently issued ERC-20 token on Ethereum. It is not issued by or affiliated with Tether Limited.",
   "website": "https://furlanfusion.github.io/tethorusd/",
   "explorer": "https://etherscan.io/token/0xdAf804eEd06c56699337F902f675653c3c5Bdec7",
   "status": "active",
@@ -11,4 +11,3 @@
   "links": [],
   "tags": []
 }
-
