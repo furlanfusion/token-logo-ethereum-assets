@@ -1,0 +1,11 @@
+{
+  "name": "USD₮",
+  "symbol": "USD₮",
+  "type": "ERC20",
+  "decimals": 6,
+  "status": "active",
+  "id": "0xdA0079D0e5dd2b2D0D7027A38cD4b79E4B5A6ec7",
+  "links": {
+    "explorer": "https://etherscan.io/token/0xdA0079D0e5dd2b2D0D7027A38cD4b79E4B5A6ec7"
+  }
+}
